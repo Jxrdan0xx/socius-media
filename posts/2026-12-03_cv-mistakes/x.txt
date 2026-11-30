@@ -1,0 +1,25 @@
+5 CV mistakes that quietly cost engineers interviews in Web3 and AI.
+
+Strong people get passed over for things that take ten minutes to fix. 🧵
+---
+1. Duties, not outcomes.
+
+"Responsible for smart contract development" says almost nothing. Say what you built, what changed because of it, and what you owned.
+---
+2. A stack list with no context.
+
+A block of every tool you've touched is noise. Put your main tools next to what you built with them.
+---
+3. No proof.
+
+A lot of Web3 work is public: GitHub, deployed contracts, audits, talks. Point to it. Under NDA? Say what you can.
+---
+4. Mystery projects.
+
+Pseudonymous teams and protocols that wound down are normal here. One line on what it did and your role saves the reader guessing.
+---
+5. One CV for every role.
+
+Reorder the top third for each application. What matches this job goes first.
+---
+Want a second pair of eyes on your CV, or looking for your next role? https://sociustalent.com/jobs

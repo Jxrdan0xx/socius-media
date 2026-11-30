@@ -1,0 +1,19 @@
+Five CV mistakes that cost technical candidates interviews.
+
+We read a lot of CVs from engineers and technical people in Web3 and AI. Strong candidates still get passed over for reasons that take ten minutes to fix.
+
+1. Duties, not outcomes. "Responsible for smart contract development" tells a hiring manager very little. Say what you built, what changed because of it, and what you owned.
+
+2. A stack list with no context. A block of every tool you have touched reads as noise. Put your main tools next to what you built with them.
+
+3. No way to check your work. A lot of Web3 work is public: code on GitHub, deployed contracts, audits, papers, talks. Point to it. If it's under NDA, say what you can.
+
+4. Projects nobody has heard of. Pseudonymous teams, DAOs and protocols that wound down are normal in this industry. Add one line on what the project did and what your role was, so the reader doesn't have to guess.
+
+5. One CV for every role. Reorder the top third for each application, so the skills and projects that match this job are the first thing anyone reads.
+
+Save the carousel for your next application, and share it with someone who's job hunting.
+
+Want a second pair of eyes on your CV before you apply? Send us a message.
+
+#Web3 #CareerAdvice #TechCareers

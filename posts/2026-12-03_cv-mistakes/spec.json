@@ -1,0 +1,60 @@
+[
+ {
+  "id": "cv-mistakes",
+  "theme": "frame",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Candidate checklist",
+    "title": "CV mistakes that <span class='g'>cost you interviews.</span>",
+    "sub": "For engineers and technical candidates in Web3 and AI. Check yours against these five before your next application."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Mistake 01",
+    "title": "Duties, <span class='g'>not outcomes.</span>",
+    "rows": [
+     ["Before", "Responsible for smart contract development"],
+     ["After", "Wrote and shipped the staking contracts, then led the fixes after an external audit"]
+    ],
+    "sub": "Say what you built, what changed because of it, and what you owned."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Mistake 02",
+    "title": "A stack list <span class='g'>with no context.</span>",
+    "sub": "A block of every tool you've touched tells a hiring manager very little. Put your main tools next to what you built with them.",
+    "chips": ["Rust: indexer", "Solidity: vaults", "TypeScript: wallet UI", "Python: ML pipeline"]
+   },
+   {
+    "type": "question",
+    "eyebrow": "Mistake 03",
+    "title": "Can they <span class='g'>check your work?</span>",
+    "options": [
+     "GitHub or code samples",
+     "Deployed contracts or live products",
+     "Audits, papers or talks"
+    ],
+    "sub": "A lot of Web3 work is public. Point to it. If it's under NDA, say what you can."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Mistake 04",
+    "title": "Projects <span class='g'>nobody has heard of.</span>",
+    "sub": "Pseudonymous teams, DAOs and protocols that wound down are normal in this industry. Add one line on what the project did and what your role was, so the reader doesn't have to guess."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Mistake 05",
+    "title": "One CV for <span class='g'>every role.</span>",
+    "sub": "Reorder the top third for each application. The skills and projects that match this job should be the first thing anyone reads."
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Save this checklist",
+    "title": "Want a second pair of eyes <span class='g'>on your CV?</span>",
+    "sub": "Send it over. We'll tell you what a Web3 or AI hiring manager will notice first."
+   }
+  ]
+ }
+]
