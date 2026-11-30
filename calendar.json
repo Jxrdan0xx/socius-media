@@ -756,8 +756,23 @@
    "topic": "CV mistakes that cost technical candidates interviews",
    "format": "carousel",
    "goal": "Candidate growth",
-   "status": "todo",
-   "note": "Moved to December to stay within the 20 posts/month budget 9 Nov: moved from 2026-12-04 to 2026-12-03 (Tue-Thu rule, Buffer timing study)."
+   "status": "scheduled",
+   "note": "Moved to December to stay within the 20 posts/month budget 9 Nov: moved from 2026-12-04 to 2026-12-03 (Tue-Thu rule, Buffer timing study). 30 Nov run: scheduled. 7 slides frame: cover opener (last frame post, 11 Nov, opened with a stat and had no cta slide), statement rows (before/after), statement chips, question (A/B/C), statement, statement, cta. Variety: previous 3 feed posts terminal (1 Dec), gradient (26 Nov), white (24 Nov); frame is 0 of the last 6. Instagram + Facebook 3 Dec 18:00 (Metricool December: 2 posts before this). LinkedIn Thu 3 Dec 15:30 via Buffer document carousel, no URL, CTA 'Send us a message'. X 7-post thread Thu 3 Dec 14:30, cover attached, link only in final reply.",
+   "title": "CV mistakes that cost you interviews",
+   "folder": "posts/2026-12-03_cv-mistakes",
+   "slides": 7,
+   "metricool_id": 447365476,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=-8275324245860203229",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b0d392b5f81e331a99164f4",
+    "date": "2026-12-03 15:30"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12295522,
+    "date": "2026-12-03 14:30"
+   }
   },
   {
    "date": "2026-12-08",
