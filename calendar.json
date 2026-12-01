@@ -17,7 +17,8 @@
    "times": "LinkedIn company page: weekdays 15:00-16:30 Europe/London (UK afternoon peak + US East morning), on the Instagram date or the next good weekday. Prefer Wed/Thu/Fri for the strongest posts (hiring-intelligence carousels); avoid Mondays. No morning slots. Nov 2026 test (Jordan, 9 Nov) based on Buffer's 2026 study of 4.8M posts: best 3-8pm local, top slots Wed 4pm and Fri 3-4pm, mornings and Mondays weakest. Oct used 08:45/12:15; the 1 Dec review compares the two.",
    "format": "Same images. Carousels: Buffer document (linkedin.pdf, swipeable). Single image: normal image post.",
    "caption": "Rewrite for LinkedIn: company voice ('we'), a little longer and more considered, max 3 hashtags. NO links anywhere (Buffer free has no first comment): end with a soft CTA like 'Send us a message'. Never 'link in bio'. Never mention how many roles we have.",
-   "format_review": "Oct 2026 review (early read, 5 posts): document carousels (19 Oct, 22 Oct) got 54 and 75 clicks and ~21–22% engagement; single-image posts (20 Oct, 27 Oct) got more impressions but 2–5% engagement and 15–18 clicks. Default every LinkedIn version to a multi-slide document carousel; use a single image only for short holiday posts."
+   "format_review": "Oct 2026 review (early read, 5 posts): document carousels (19 Oct, 22 Oct) got 54 and 75 clicks and ~21–22% engagement; single-image posts (20 Oct, 27 Oct) got more impressions but 2–5% engagement and 15–18 clicks. Default every LinkedIn version to a multi-slide document carousel; use a single image only for short holiday posts.",
+   "timing_test_dec": "1 Dec 2026 review: the November afternoon test was NOT conclusive. Like-for-like (non-photo document carousels) the October/early-November 08:45/12:15 posts did better (n=5: median 344 impressions, 73 derived clicks, 22.1% engagement rate, 6 comments) than the November 15:00-16:30 posts (n=4: median 210 impressions, 40 clicks, 17.9%, 2 comments). The afternoon group's higher overall rate came from the two Breakpoint photo carousels. December test: alternate company-page posts between 12:15 (midday arm) and 15:30 (afternoon arm), Tue-Thu only, document carousels, pairing similar content across the two arms. Each todo post carries a 'linkedin_time': use it (it overrides 'times'). Already scheduled: 2 Dec 16:00, 3 Dec 15:30 (afternoon arm). Midday arm: 10, 15, 22 Dec. Afternoon arm: 8, 16 Dec. Compare in the 1 Jan review; if still unclear, default to 12:15 for hiring-intelligence carousels. No 08:45 slots."
   },
   "monthly_post_budget": {
    "limit": 20,
@@ -64,7 +65,8 @@
    "linkedin_live_roles": "Avoid putting company-page live-roles posts on Fridays, so they don't clash with Jordan's personal Friday round-up."
   },
   "performance_reviews": [
-   "reports/2026-10.md"
+   "reports/2026-10.md",
+   "reports/2026-11.md"
   ],
   "buffer": {
    "what": "Buffer free plan, org 6aeae05bbc5e44aae22f8da8. Channels: socius_li (Socius LinkedIn page), jordan_li (Jordan Edwards personal LinkedIn), jordan_x (@jxrdan0x personal X). Script: engine/buffer_post.py. Key only in private scheduled-task prompts.",
@@ -785,56 +787,100 @@
    "format": "carousel",
    "goal": "Business leads",
    "testimonial": "Borja Moll Calvo",
-   "note": "Use photo theme instead if a photo of Josh is in posts/photos/. Review 1 Nov: moved from 12:00 to 18:00; both noon IG posts in October had the lowest reach (16 and 21). 9 Nov: moved from 2026-11-21 to 2026-11-24 (Tue-Thu rule, Buffer timing study). 21 Nov run: swapped with the 24 Nov slot ('When should a startup bring in a recruiter?') because 24 Nov would have been a testimonial only two feed posts after the 17 Nov testimonial carousel (BRAND: testimonials at most 1 in 6 posts). 8 Dec is the 6th feed post after 17 Nov. Theme stays white; the next run should re-check the variety rule (16 Dec is also white)."
+   "note": "Use photo theme instead if a photo of Josh is in posts/photos/. Review 1 Nov: moved from 12:00 to 18:00; both noon IG posts in October had the lowest reach (16 and 21). 9 Nov: moved from 2026-11-21 to 2026-11-24 (Tue-Thu rule, Buffer timing study). 21 Nov run: swapped with the 24 Nov slot ('When should a startup bring in a recruiter?') because 24 Nov would have been a testimonial only two feed posts after the 17 Nov testimonial carousel (BRAND: testimonials at most 1 in 6 posts). 8 Dec is the 6th feed post after 17 Nov. Theme stays white; the next run should re-check the variety rule (16 Dec is also white). Review 1 Dec: LinkedIn at 15:30 (afternoon arm of the December midday-vs-afternoon test, see config.linkedin.timing_test_dec). End the LinkedIn caption with one specific question to invite comments (company-page comments fell from 11 to 2 in November). Theme white still passes the variety rule (previous three: 3 Dec frame, 1 Dec terminal, 26 Nov gradient).",
+   "linkedin_time": "2026-12-08 15:30"
   },
   {
-   "n": 21,
-   "date": "2026-12-10",
-   "time": "20:00",
-   "theme": "light",
-   "pillar": "Industry insight",
-   "topic": "Skills Web3 and AI startups are hiring for right now (keep general, no invented stats)",
-   "format": "carousel",
-   "goal": "Authority",
+   "date": "2026-12-09",
+   "time": "14:30",
    "status": "todo",
-   "note": "Moved to December to stay within the 20 posts/month budget"
-  },
-  {
-   "n": 6,
-   "date": "2026-12-15",
-   "time": "18:00",
-   "theme": "midnight",
-   "pillar": "Hiring intelligence",
-   "topic": "The perfect candidate doesn't exist (and what to hire for instead)",
-   "format": "carousel",
-   "goal": "Engagement",
-   "status": "todo",
-   "note": "Moved to make room for real photo posts 9 Nov: moved from 2026-12-13 to 2026-12-15 (Tue-Thu rule, Buffer timing study)."
+   "pillar": "Culture & moments",
+   "theme": null,
+   "channels": [
+    "x"
+   ],
+   "format": "x-single",
+   "topic": "X-only photo post: one unseen Breakpoint London shot (posts/photos/breakpoint-2026/day1-signpost.jpg or day1-hat-badge.jpg; never day3-sponsor-wall or any photo with identifiable strangers). Line: already looking at the 2027 conference calendar, which event should we not miss? Invite replies. No link.",
+   "note": "Review 1 Dec: added to use a spare December Typefully credit. Real event photos were November's best content on every channel we can measure."
   },
   {
    "n": 9,
-   "date": "2026-12-16",
-   "time": "18:00",
-   "theme": "white",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "theme": "light",
    "pillar": "Hiring intelligence",
-   "topic": "What makes a strong founding engineer?",
+   "topic": "What makes a strong founding engineer? Build it as a scorecard founders can rate a candidate against (5-6 traits, one per slide, plain language, no invented stats), not as a pitch for our services.",
    "format": "carousel",
    "goal": "Hiring leads",
    "status": "todo",
-   "note": "Moved to make room for real photo posts. Review 1 Nov: moved from 12:00 to 18:00 (noon IG slots weakest in October)."
+   "note": "Moved to make room for real photo posts. Review 1 Nov: moved from 12:00 to 18:00 (noon IG slots weakest in October). Review 1 Dec: moved from 16 Dec to 10 Dec and theme white -> light (16 Dec white clashed with 8 Dec white under the variety rule, and 15/16 Dec were two hiring-intelligence posts back to back). Self-diagnosis checklists (19 Oct hiring mistake, 22 Oct three signs) earned the most LinkedIn clicks and comments; the 25 Nov 'when to bring in a recruiter' carousel, which sold our service, earned 9 clicks. LinkedIn 12:15 (midday arm of the December timing test). End the LinkedIn caption with a question founders can answer in one line.",
+   "linkedin_time": "2026-12-10 12:15"
+  },
+  {
+   "n": 21,
+   "date": "2026-12-15",
+   "time": "18:00",
+   "theme": "midnight",
+   "pillar": "Live opportunities",
+   "topic": "Open roles, salary upfront (December): 3-4 real roles from sociustalent.com/jobs, one per slide, each with the skill it hinges on (title, sector, location and salary exactly as listed; never a count of roles). Same shape as the 9 Nov 'Open roles, with the salary upfront' carousel. If the jobs page can't be read, swap for an evergreen 'skills Web3 and AI startups are hiring for' carousel (general, no invented stats).",
+   "format": "carousel",
+   "goal": "Candidates and hiring leads",
+   "status": "todo",
+   "note": "Moved to December to stay within the 20 posts/month budget Review 1 Dec: moved from 10 Dec to 15 Dec and merged with a live-roles post. The 9 Nov roles carousel was the best non-photo LinkedIn company post of November (99 derived clicks and 67.7% engagement rate on 161 impressions, 2 shares, 1 comment). Tuesday keeps it clear of Jordan's Friday roles round-up. LinkedIn 12:15 (midday arm of the timing test).",
+   "linkedin_time": "2026-12-15 12:15"
+  },
+  {
+   "n": 6,
+   "date": "2026-12-16",
+   "time": "18:00",
+   "theme": "gradient",
+   "pillar": "Hiring intelligence",
+   "topic": "The perfect candidate doesn't exist (and what to hire for instead): a keepable checklist of the 3-4 things that matter most vs the nice-to-haves that shrink your pool. Founders' point of view, no invented stats.",
+   "format": "carousel",
+   "goal": "Engagement",
+   "status": "todo",
+   "note": "Moved to make room for real photo posts 9 Nov: moved from 2026-12-13 to 2026-12-15 (Tue-Thu rule, Buffer timing study). Review 1 Dec: moved from 15 Dec to 16 Dec and theme midnight -> gradient (variety rule: previous three are 15 Dec midnight, 10 Dec light, 8 Dec white). LinkedIn 15:30 (afternoon arm of the timing test; pairs with the 10 Dec midday hiring-intelligence carousel). End with a question.",
+   "linkedin_time": "2026-12-16 15:30"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:30",
+   "status": "todo",
+   "pillar": "Conversation",
+   "theme": null,
+   "channels": [
+    "x"
+   ],
+   "format": "x-single",
+   "topic": "X-only question: Founders, which hire do you wish you'd made six months earlier? Single post, no stats, invite replies. No link.",
+   "note": "Review 1 Dec: added to use a spare December Typefully credit."
   },
   {
    "n": 24,
    "date": "2026-12-22",
-   "time": "20:00",
+   "time": "18:00",
    "theme": "photo",
    "pillar": "Socius brand and proof",
-   "topic": "Meet the team: carousel of the illustrated portraits in posts/photos/team/ (Jordan, Founder; Joshua, Recruiter; Tegan, Researcher) using raw slides with name/role tags, ending with a cta slide. Bios as on sociustalent.com.",
+   "topic": "Meet the team + season's greetings: cover = real photo of Jordan at Breakpoint (posts/photos/breakpoint-2026/selfie-balcony-socius-tee.jpg, raw slide), then the illustrated portraits in posts/photos/team/ (Jordan, Founder; Joshua, Recruiter; Tegan, Researcher) as raw slides with name/role tags, then a short 'Thanks for 2026, see you in the new year' cta slide. Bios as on sociustalent.com. No invented year-in-review numbers.",
    "format": "carousel",
    "goal": "Trust",
    "status": "todo",
-   "photo": "team/*",
-   "note": "Review 1 Nov: moved from 12:00 to 20:00 (noon IG slots weakest in October). 9 Nov: moved from 2026-12-19 to 2026-12-22 (Tue-Thu rule, Buffer timing study)."
+   "photo": "breakpoint-2026/selfie-balcony-socius-tee.jpg + team/*",
+   "note": "Review 1 Nov: moved from 12:00 to 20:00 (noon IG slots weakest in October). 9 Nov: moved from 2026-12-19 to 2026-12-22 (Tue-Thu rule, Buffer timing study). Review 1 Dec: now doubles as the Christmas post (25 Dec moment) so we don't add a generic holiday graphic (26 Nov Thanksgiving static: 46 IG reach, 3 LinkedIn clicks). Real faces were November's clear winner: the 16 and 19 Nov Breakpoint photo carousels reached 552 and 475 on Instagram vs a median of 49 for graphics, and drove 265 and 195 derived LinkedIn clicks. Time 20:00 -> 18:00 (no difference between 18:00 and 20:00 in November; earlier is safer in Christmas week). LinkedIn 12:15 (midday arm).",
+   "linkedin_time": "2026-12-22 12:15"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:30",
+   "status": "todo",
+   "pillar": "Conversation",
+   "theme": null,
+   "channels": [
+    "x"
+   ],
+   "format": "x-single",
+   "topic": "X-only question: what's the one role your team must get right in 2027? Single post, no stats, invite replies. No link.",
+   "note": "Review 1 Dec: added to use the last spare December Typefully credit (Tuesday between Christmas and New Year)."
   }
  ],
  "pinned": [

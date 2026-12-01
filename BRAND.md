@@ -29,17 +29,19 @@ Both, with emphasis on business growth: founders, CTOs, heads of engineering and
 - Hiring intelligence (founders/CTOs): 25%
 - Culture & moments: 20%. Crypto history days, big industry news, conferences (who's going?), holidays. See `moments.json`.
 - Candidate value: 15%
-- Conversation: 10%. 'Settle this' polls, hot takes, questions that get comments.
+- Conversation: 5% on Instagram/LinkedIn (polls and A/B/C questions got no comments in Oct or Nov); keep questions mainly as X-only posts, and end LinkedIn captions with one specific question instead.
 - Live opportunities: 15%
-- Proof (testimonials, Socius story, behind the scenes): 15%
+- Proof (testimonials, Socius story, behind the scenes, **real photos of Jordan and the team**): 20%. Changed 1 Dec 2026: real-people posts were the top performers in both October and November.
 Never two posts of the same pillar back to back. Testimonials at most 1 in 6 posts.
 
 ## Performance learnings (monthly reviews in `reports/`)
 Early reads, not laws. Update each month; the hard rules above always win.
 - **Oct 2026 (early read, ~6 posts per channel):** real photos beat graphics on Instagram by ~4x reach (Token2049 photo: 89 vs 16–24). On LinkedIn, document carousels (hiring intelligence) drove the clicks, comments and shares; single images got impressions but almost no interaction. No Instagram post has earned a save or share yet, and the A/B/C poll got no votes on any channel. Noon Instagram slots were weakest. Content mix percentages unchanged until there's more data.
 - **Nov 2026 timing test (Jordan, 9 Nov):** LinkedIn moved to afternoons (company page 15:00-16:30 UK; Jordan's Wanted Wednesday 16:00, Friday roles 15:00) after Buffer's 2026 study (4.8M posts: 3-8pm local best, Wed 4pm and Fri 3-4pm top, mornings and Mondays weakest). Compare against October's 08:45/12:15 results in the 1 Dec review.
+  - **Result (1 Dec review): not conclusive.** Like-for-like non-photo document carousels did better at 08:45/12:15 (n=5: median 344 impressions, 73 clicks, 6 comments) than at 15:00-16:30 (n=4: median 210 impressions, 40 clicks, 2 comments); the afternoon's best numbers came from the Breakpoint photo posts. December alternates 12:15 and 15:30 (config.linkedin.timing_test_dec). Jordan's personal Wed 16:00 / Fri 15:00 slots look fine (keep).
 - **Buffer 2026 studies applied (9 Nov):** X moves to 14:00-15:30 UK (9-11am local is best, evenings worst); Instagram/Facebook feed on Tue-Thu (Fri/Sat weakest); LinkedIn carousels confirmed (21.8% vs 6.5% single image). Replying to comments lifts engagement most on LinkedIn (+30%).
 - Implications: LinkedIn versions default to document carousels; keep photo posts at least every 2 weeks; build candidate/tips carousels as keepable checklists; Instagram at 18:00 or 20:00.
+- **Nov 2026 (12 IG posts, 12 LinkedIn company posts):** real event photos won everywhere. Breakpoint day two / wrap-up reached 552 and 475 on Instagram (graphics median 49) and drove the most LinkedIn clicks (265 and 195) and the only Instagram shares (2) and most follows. A laptop/sea photo with no face (5 Nov) did no better than graphics: faces and real events are what work. Best non-photo LinkedIn post: 'Open roles, with the salary upfront' (9 Nov). Self-promotional 'when to hire a recruiter' content and announcements (Telegram launch: 13 LinkedIn impressions) did worst. Still zero Instagram saves on every post, including the 'save this' checklist (11 Nov): stop optimising Instagram for saves; use it for people and events. Jordan's own personal stories reach far more people than anything on the company page (26 Nov 'placed the same candidate twice': 25,090 impressions).
 
 ## Design: variety is a rule
 Rendered by `engine/build.py` (1080×1350 JPEG). Write a spec JSON; don't hand-design. See `engine/showcase_spec.json`.
