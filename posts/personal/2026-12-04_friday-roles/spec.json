@@ -1,0 +1,67 @@
+[
+ {
+  "id": "friday-roles",
+  "theme": "midnight",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Live on the desk · 4 Dec",
+    "title": "New seats in <span class='g'>onchain finance.</span>",
+    "sub": "Legal, quant and social. Swipe for salaries and locations."
+   },
+   {
+    "type": "stat",
+    "eyebrow": "Head of Legal",
+    "stat": "$200–300k",
+    "unit": "base salary",
+    "title": "Lead legal for <span class='g'>onchain finance infrastructure.</span>",
+    "chips": [
+     "Onchain infra",
+     "Remote: US / Europe"
+    ]
+   },
+   {
+    "type": "stat",
+    "eyebrow": "Quantitative Developer",
+    "stat": "$150–220k",
+    "unit": "base salary",
+    "title": "Onchain quant strategies, <span class='g'>reporting to the CEO.</span>",
+    "chips": [
+     "Onchain trading",
+     "New York, 2–3 days onsite"
+    ]
+   },
+   {
+    "type": "stat",
+    "eyebrow": "Head of Social",
+    "stat": "$80–160k",
+    "unit": "base salary",
+    "title": "Own social for a trading app <span class='g'>across crypto and TradFi.</span>",
+    "chips": [
+     "Trading app",
+     "Remote: UK / EU / US / Asia"
+    ]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Also on the desk",
+    "title": "More roles <span class='g'>live now.</span>",
+    "rows": [
+     [
+      "Senior Engineering Manager"
+     ],
+     [
+      "Founding Product Manager (DCM)"
+     ],
+     [
+      "Staff Machine Learning Engineer"
+     ]
+    ],
+    "buttons": [
+     "sociustalent.com/jobs",
+     "Hiring? sociustalent.com/talent"
+    ]
+   }
+  ]
+ }
+]
