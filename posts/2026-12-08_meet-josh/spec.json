@@ -1,0 +1,8 @@
+[{"id": "meet-josh", "theme": "white", "slides": [
+ {"type": "statement", "eyebrow": "Meet the team", "title": "Meet <span class='g'>Josh.</span>", "sub": "Joshua Moore, Blockchain Recruiter at Socius. He looks after DeFi, NFT and infrastructure hiring. Here's what one client says about working with him."},
+ {"type": "quote", "eyebrow": "In a client's words", "quote": "Joshua is one of the hardest-working recruiters I've come across. He stays on top of the process, follows up without being chased, and holds his timelines.", "name": "Borja Moll Calvo", "role": "BD Lead"},
+ {"type": "statement", "eyebrow": "Why it matters", "title": "Small habits, <span class='g'>big difference.</span>", "rows": [["Follows up without being chased", "Nobody is left wondering where things stand"], ["Holds his timelines", "Good candidates don't drift to other offers"], ["Fit over fill", "The hire still makes sense a year later"]]},
+ {"type": "quote", "eyebrow": "The part we like most", "quote": "I've worked with a lot of recruitment agencies over the years… Most importantly, he fights for the right fit, not just the fill. That combination is rarer than it should be! If you're hiring or looking, he's who I'd call.", "name": "Borja Moll Calvo", "role": "BD Lead"},
+ {"type": "statement", "eyebrow": "Josh's patch", "title": "Building in <span class='g'>DeFi or infra?</span>", "sub": "Josh works both sides: the teams building, and the people they need.", "chips": ["DeFi", "NFT", "Infrastructure"]},
+ {"type": "cta", "title": "Talk to <span class='g'>Josh.</span>", "sub": "Hiring, or open to your next move? Send us a message and we'll put you in touch.", "buttons": ["Message us", "sociustalent.com"]}
+]}]
