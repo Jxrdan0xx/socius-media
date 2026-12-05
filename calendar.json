@@ -780,15 +780,30 @@
    "date": "2026-12-08",
    "time": "20:00",
    "theme": "white",
-   "status": "todo",
+   "status": "scheduled",
    "n": 18,
    "pillar": "Socius brand and proof",
    "topic": "Meet Josh: client testimonial from Borja Moll Calvo (Josh's, in TESTIMONIALS.md). Credit Joshua Moore, Blockchain Recruiter at Socius",
    "format": "carousel",
    "goal": "Business leads",
    "testimonial": "Borja Moll Calvo",
-   "note": "Use photo theme instead if a photo of Josh is in posts/photos/. Review 1 Nov: moved from 12:00 to 18:00; both noon IG posts in October had the lowest reach (16 and 21). 9 Nov: moved from 2026-11-21 to 2026-11-24 (Tue-Thu rule, Buffer timing study). 21 Nov run: swapped with the 24 Nov slot ('When should a startup bring in a recruiter?') because 24 Nov would have been a testimonial only two feed posts after the 17 Nov testimonial carousel (BRAND: testimonials at most 1 in 6 posts). 8 Dec is the 6th feed post after 17 Nov. Theme stays white; the next run should re-check the variety rule (16 Dec is also white). Review 1 Dec: LinkedIn at 15:30 (afternoon arm of the December midday-vs-afternoon test, see config.linkedin.timing_test_dec). End the LinkedIn caption with one specific question to invite comments (company-page comments fell from 11 to 2 in November). Theme white still passes the variety rule (previous three: 3 Dec frame, 1 Dec terminal, 26 Nov gradient).",
-   "linkedin_time": "2026-12-08 15:30"
+   "note": "Use photo theme instead if a photo of Josh is in posts/photos/. Review 1 Nov: moved from 12:00 to 18:00; both noon IG posts in October had the lowest reach (16 and 21). 9 Nov: moved from 2026-11-21 to 2026-11-24 (Tue-Thu rule, Buffer timing study). 21 Nov run: swapped with the 24 Nov slot ('When should a startup bring in a recruiter?') because 24 Nov would have been a testimonial only two feed posts after the 17 Nov testimonial carousel (BRAND: testimonials at most 1 in 6 posts). 8 Dec is the 6th feed post after 17 Nov. Theme stays white; the next run should re-check the variety rule (16 Dec is also white). Review 1 Dec: LinkedIn at 15:30 (afternoon arm of the December midday-vs-afternoon test, see config.linkedin.timing_test_dec). End the LinkedIn caption with one specific question to invite comments (company-page comments fell from 11 to 2 in November). Theme white still passes the variety rule (previous three: 3 Dec frame, 1 Dec terminal, 26 Nov gradient). 5 Dec run: scheduled. 6 slides white: statement opener (last white post, 24 Nov, opened with a cover), quote, statement rows, quote, statement chips, cta. Kept white: no real photo of Josh exists (only the illustrated portrait, saved for the 22 Dec team post). Variety: previous 3 feed posts frame (3 Dec), terminal (1 Dec), gradient (26 Nov); white is 1 of the previous 5 (24 Nov), 2 of 6 with this. Borja testimonial quoted verbatim with one '…' trim. Instagram + Facebook Tue 8 Dec 20:00 (Metricool December: 2 posts before this). LinkedIn Tue 8 Dec 15:30 via Buffer document carousel, no URL, CTA 'Send us a message', ends with a question. X 4-post thread Tue 8 Dec 14:30, cover attached, link only in final reply (Typefully quota 2 used before this, 7 left after; 7 X posts still planned for December). Clean-up: Buffer socius_li had nothing scheduled, nothing to fix.",
+   "linkedin_time": "2026-12-08 15:30",
+   "title": "Meet Josh",
+   "folder": "posts/2026-12-08_meet-josh",
+   "slides": 6,
+   "metricool_id": 455186113,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=-4393875927496243937",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b13d0817dfe7571aa43ca33",
+    "date": "2026-12-08 15:30"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12427882,
+    "date": "2026-12-08 14:30"
+   }
   },
   {
    "date": "2026-12-09",
