@@ -42,7 +42,6 @@
    "unused": [
     "coffee-linkedin-laptop.jpg (casual 'Monday coffee' / desk post)",
     "breakpoint-2026/collector-crypt-booth.jpg (identifiable attendees: avoid as a feature image)",
-    "breakpoint-2026/day1-hat-badge.jpg",
     "breakpoint-2026/day1-signpost.jpg",
     "breakpoint-2026/selfie-balcony-socius-tee.jpg (alt Breakpoint selfie, Socius tee visible)"
    ],
@@ -51,7 +50,8 @@
     "2025-workation-laptop-sea-view.jpg",
     "laptop-socius-sunny-cafe.jpg",
     "team/*",
-    "breakpoint-2026/ (selfie-balcony-socius-tee, hall-from-balcony, olympia-station-gates, day1-badge-breakpoint-wall, day1-bull: 19 Nov recap)"
+    "breakpoint-2026/ (selfie-balcony-socius-tee, hall-from-balcony, olympia-station-gates, day1-badge-breakpoint-wall, day1-bull: 19 Nov recap)",
+    "breakpoint-2026/day1-hat-badge.jpg (9 Dec X-only post)"
    ],
    "note": "Only use photos from posts/photos/. Raw slide type for people photos so text never covers faces."
   },
@@ -808,7 +808,7 @@
   {
    "date": "2026-12-09",
    "time": "14:30",
-   "status": "todo",
+   "status": "scheduled",
    "pillar": "Culture & moments",
    "theme": null,
    "channels": [
@@ -816,7 +816,14 @@
    ],
    "format": "x-single",
    "topic": "X-only photo post: one unseen Breakpoint London shot (posts/photos/breakpoint-2026/day1-signpost.jpg or day1-hat-badge.jpg; never day3-sponsor-wall or any photo with identifiable strangers). Line: already looking at the 2027 conference calendar, which event should we not miss? Invite replies. No link.",
-   "note": "Review 1 Dec: added to use a spare December Typefully credit. Real event photos were November's best content on every channel we can measure."
+   "note": "Review 1 Dec: added to use a spare December Typefully credit. Real event photos were November's best content on every channel we can measure. 6 Dec run: scheduled. Single X post with day1-hat-badge.jpg (Jordan's own BP26 badge and Solana cap, no faces or strangers), alt text set, no link, ends with a question. Typefully quota before: 2 used, 8 left; with 8 Dec Josh and this scheduled, 6 left for the 6 remaining December X posts (10, 15, 16, 17, 22, 29 Dec). Clean-up: Buffer socius_li had only 8 Dec Meet Josh scheduled (no URL, no role count), nothing to fix.",
+   "title": "Breakpoint photo: which 2027 conference should we not miss?",
+   "folder": "posts/2026-12-09_x-2027-conferences",
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12447443,
+    "date": "2026-12-09 14:30"
+   }
   },
   {
    "n": 9,
