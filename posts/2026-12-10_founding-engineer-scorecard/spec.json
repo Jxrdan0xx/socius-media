@@ -1,0 +1,90 @@
+[
+ {
+  "id": "founding-engineer-scorecard",
+  "theme": "light",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "A scorecard for founders",
+    "title": "Hiring your <span class='g'>first engineer?</span>",
+    "sub": "Five traits to rate a founding engineer against, 1 to 5. Plain language, no buzzwords. Bring it to your next final round."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Trait 01 / 05 \u00b7 Ownership",
+    "title": "They own outcomes, <span class='g'>not tickets.</span>",
+    "sub": "Ask about something they built end to end. Then ask what they did the day it broke.",
+    "chips": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "type": "question",
+    "eyebrow": "Trait 02 / 05 \u00b7 Judgement",
+    "title": "Ask: <span class='g'>ship it this week,</span> or build it properly?",
+    "options": [
+     "Picks one, no reason given: 1",
+     "Explains the trade-off: 3",
+     "Says what they'd cut, what they'd never cut, and when they'd come back to it: 5"
+    ]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Trait 03 / 05 \u00b7 Security instinct",
+    "title": "On-chain mistakes <span class='g'>don't roll back.</span>",
+    "rows": [
+     [
+      "Strong signal",
+      "Brings up testing, audits and failure cases before you ask"
+     ],
+     [
+      "Weak signal",
+      "Treats security as someone else's job, later"
+     ]
+    ]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Trait 04 / 05 \u00b7 Comfort with ambiguity",
+    "title": "No spec? <span class='g'>No problem.</span>",
+    "sub": "Early on, nobody hands them a roadmap. Look for people who turn a vague problem into a first version, then ask good questions.",
+    "chips": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Trait 05 / 05 \u00b7 Pulls people in",
+    "title": "Would strong engineers <span class='g'>want to work with them?</span>",
+    "rows": [
+     [
+      "They explain clearly",
+      "To you, to users, to engineer number two"
+     ],
+     [
+      "They raise the bar",
+      "And they'll help you hire the next ones"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Add it up",
+    "title": "Score them <span class='g'>honestly.</span>",
+    "sub": "Rate each trait 1 to 5 straight after the interview, before the team talks. Want a second opinion on a founding hire? Send us a message.",
+    "buttons": [
+     "Message us",
+     "sociustalent.com"
+    ]
+   }
+  ]
+ }
+]

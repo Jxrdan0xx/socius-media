@@ -1,0 +1,21 @@
+Hiring your first engineer? Here's a scorecard to rate them against.
+
+A founding engineer shapes the codebase, the culture and the next five hires. It's also the hire where a strong CV tells you least. So we put together five traits to score from 1 to 5, in plain language.
+
+1. Ownership. They own outcomes, not tickets. Ask about something they built end to end, then ask what they did the day it broke.
+
+2. Judgement. Ask: ship it this week, or build it properly? A weak answer picks one with no reason. A strong one says what they'd cut, what they'd never cut, and when they'd come back to it.
+
+3. Security instinct. On-chain mistakes don't roll back. The best candidates bring up testing, audits and failure cases before you ask.
+
+4. Comfort with ambiguity. Nobody hands them a roadmap. Look for people who turn a vague problem into a first version, then ask good questions.
+
+5. Pulls people in. Would strong engineers want to work with them? They explain clearly, and they'll help you hire engineer number two.
+
+One tip: score each trait straight after the interview, before the team compares notes.
+
+Founders: which trait would you add to the list?
+
+If you're weighing up a founding hire and want a second opinion, send us a message.
+
+#Web3Hiring #StartupHiring #FoundingEngineer

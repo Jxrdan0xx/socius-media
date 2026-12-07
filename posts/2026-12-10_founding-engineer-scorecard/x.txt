@@ -1,0 +1,21 @@
+Hiring your first engineer? Score them 1 to 5 on these five traits. 🧵
+---
+1. Ownership. They own outcomes, not tickets.
+
+Ask about something they built end to end. Then ask what they did the day it broke.
+---
+2. Judgement. Ask: ship it this week, or build it properly?
+
+Strong answer: what they'd cut, what they'd never cut, and when they'd come back to it.
+---
+3. Security instinct. On-chain mistakes don't roll back.
+
+The best bring up testing, audits and failure cases before you ask.
+---
+4. Comfort with ambiguity. No roadmap, no problem: they turn a vague brief into a first version.
+
+5. Pulls people in. Strong engineers would want to work with them.
+---
+Score straight after the interview, before the team compares notes.
+
+Weighing up a founding hire? DM us. https://sociustalent.com/talent
