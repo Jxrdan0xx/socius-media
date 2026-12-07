@@ -834,9 +834,24 @@
    "topic": "What makes a strong founding engineer? Build it as a scorecard founders can rate a candidate against (5-6 traits, one per slide, plain language, no invented stats), not as a pitch for our services.",
    "format": "carousel",
    "goal": "Hiring leads",
-   "status": "todo",
-   "note": "Moved to make room for real photo posts. Review 1 Nov: moved from 12:00 to 18:00 (noon IG slots weakest in October). Review 1 Dec: moved from 16 Dec to 10 Dec and theme white -> light (16 Dec white clashed with 8 Dec white under the variety rule, and 15/16 Dec were two hiring-intelligence posts back to back). Self-diagnosis checklists (19 Oct hiring mistake, 22 Oct three signs) earned the most LinkedIn clicks and comments; the 25 Nov 'when to bring in a recruiter' carousel, which sold our service, earned 9 clicks. LinkedIn 12:15 (midday arm of the December timing test). End the LinkedIn caption with a question founders can answer in one line.",
-   "linkedin_time": "2026-12-10 12:15"
+   "status": "scheduled",
+   "note": "Moved to make room for real photo posts. Review 1 Nov: moved from 12:00 to 18:00 (noon IG slots weakest in October). Review 1 Dec: moved from 16 Dec to 10 Dec and theme white -> light (16 Dec white clashed with 8 Dec white under the variety rule, and 15/16 Dec were two hiring-intelligence posts back to back). Self-diagnosis checklists (19 Oct hiring mistake, 22 Oct three signs) earned the most LinkedIn clicks and comments; the 25 Nov 'when to bring in a recruiter' carousel, which sold our service, earned 9 clicks. LinkedIn 12:15 (midday arm of the December timing test). End the LinkedIn caption with a question founders can answer in one line. 7 Dec run: scheduled. 7 slides light: cover opener (last light post, 20 Oct, was a single statement-rows slide), statement chips (1-5 score), question (score anchors A/B/C), statement rows, statement chips, statement rows, cta. Variety: previous 3 feed posts white (8 Dec), frame (3 Dec), terminal (1 Dec); light is 0 of the last 6. Instagram + Facebook Thu 10 Dec 20:00 (Metricool December: 3 posts / 6 network-posts before this). LinkedIn Thu 10 Dec 12:15 via Buffer document carousel, no URL, ends with a question and 'send us a message'. X 6-post thread Thu 10 Dec 14:30, cover attached, link only in final reply (Typefully quota 2 used, 8 remaining before this; 6 December X posts incl. this one still to publish). Clean-up: Buffer socius_li had only the 8 Dec Meet Josh post, no URL or role count, nothing to fix.",
+   "linkedin_time": "2026-12-10 12:15",
+   "title": "Hiring your first engineer? A founding engineer scorecard",
+   "folder": "posts/2026-12-10_founding-engineer-scorecard",
+   "slides": 7,
+   "metricool_id": 457384733,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=-1413373948007330352",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b1673809fd0bff1fc84442a",
+    "date": "2026-12-10 12:15"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12472433,
+    "date": "2026-12-10 14:30"
+   }
   },
   {
    "n": 21,
