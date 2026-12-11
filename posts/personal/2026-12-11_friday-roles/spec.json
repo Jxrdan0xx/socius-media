@@ -1,0 +1,7 @@
+[{"id": "friday-roles", "theme": "midnight", "slides": [
+{"type": "cover", "eyebrow": "Live on the desk · 11 Dec", "title": "Big ranges, <span class='g'>rare seats.</span>", "sub": "Creators, exchange build and ML. Swipe for salaries and locations."},
+{"type": "stat", "eyebrow": "Talent Manager, Creators & Content", "stat": "$200–400k", "unit": "base salary", "title": "Look after the creators behind a <span class='g'>fast-growing launchpad.</span>", "chips": ["Memecoin launchpad", "New York, onsite", "New this week"]},
+{"type": "stat", "eyebrow": "Founding Exchange Engineer", "stat": "$220–250k", "unit": "base salary", "title": "Build a US regulated derivatives exchange <span class='g'>from the ground up.</span>", "chips": ["Derivatives exchange", "Remote: US", "Founding hire"]},
+{"type": "stat", "eyebrow": "Staff Machine Learning Engineer", "stat": "$350–500k", "unit": "base salary", "title": "Staff-level ML at a <span class='g'>high-growth Web3</span> infra startup.", "chips": ["Web3 infrastructure", "New York, onsite"]},
+{"type": "cta", "eyebrow": "Also on the desk", "title": "More roles <span class='g'>live now.</span>", "rows": [["HFT Architecture Lead"], ["Head of Products and New Listings"], ["Senior Mobile Engineer (React Native)"]], "buttons": ["sociustalent.com/jobs", "Hiring? sociustalent.com/talent"]}
+]}]
