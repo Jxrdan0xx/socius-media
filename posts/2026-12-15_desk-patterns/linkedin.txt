@@ -1,0 +1,19 @@
+What Web3 teams keep asking us for this winter.
+
+We looked back at the roles we've worked on since November. Five patterns stood out:
+
+1. AI inside crypto. Staff ML, ML Ops and fraud data science at Web3 and fintech teams. The people who stand out have run real-time systems under load, not just trained models.
+
+2. Trading infrastructure. Exchange builds, HFT architecture and C++ trading platforms. Performance and correctness count for more than buzzwords.
+
+3. Onchain finance. Product, BD and legal seats at teams bringing lending and capital markets onchain. Fluency in both TradFi and crypto is the edge.
+
+4. Founding seats. Founding engineers, BD leads and product managers who are comfortable starting from a blank page.
+
+5. Beyond engineering. Compliance, legal, social and creator management roles are on our desk too. Crypto fluency plus a real track record in the function gets you shortlisted.
+
+If you're exploring a move into one of these lanes, or hiring for one, send us a message.
+
+Which of these five are you seeing most in your own team?
+
+#Web3 #Hiring #CryptoJobs

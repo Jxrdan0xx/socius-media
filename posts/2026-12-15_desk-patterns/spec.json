@@ -1,0 +1,56 @@
+[
+ {
+  "id": "desk-patterns",
+  "theme": "midnight",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Notes from our desk · Winter 2026",
+    "title": "What Web3 teams keep <span class='g'>asking us for</span>",
+    "sub": "Five patterns from the roles we've worked on since November, and the skills that stand out in each."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "01 · AI inside crypto",
+    "title": "ML engineers who ship <span class='g'>in production</span>",
+    "sub": "Staff ML, ML Ops and fraud data science at Web3 and fintech teams. Real-time systems under load beat models that live in a notebook.",
+    "chips": ["Staff ML Engineer", "ML Ops Engineer", "Data Scientist, Fraud"]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "02 · Trading infrastructure",
+    "title": "Engineers for <span class='g'>exchanges and desks</span>",
+    "sub": "Exchange builds, HFT architecture and C++ trading platforms. Performance and correctness count for more than buzzwords.",
+    "chips": ["Founding Exchange Engineer", "HFT Architecture Lead", "Quantitative Developer"]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "03 · Onchain finance",
+    "title": "Credit and capital markets <span class='g'>moving onchain</span>",
+    "sub": "Product, BD and legal seats at teams bringing lending and markets onchain. People fluent in both TradFi and crypto stand out.",
+    "chips": ["Product Manager", "Head of Business Development", "Head of Legal"]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "04 · Founding seats",
+    "title": "Early hires who can <span class='g'>build from zero</span>",
+    "sub": "Ownership and comfort with a blank page matter as much as the CV.",
+    "rows": [["Founding Exchange Engineer"], ["Founding BD Lead"], ["Founding Product Manager (DCM)"]]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "05 · Beyond engineering",
+    "title": "Not every Web3 seat is <span class='g'>technical</span>",
+    "sub": "Crypto fluency plus a real track record in your function is what gets you shortlisted.",
+    "chips": ["Compliance", "Legal", "Social", "Creator management", "Business development"]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Your move",
+    "title": "Which lane <span class='g'>is yours?</span>",
+    "sub": "Tell us what you're looking for and we'll keep you in mind for the right seat. Hiring for one of these? Talk to us.",
+    "buttons": ["DM us your CV", "Send us a message"]
+   }
+  ]
+ }
+]
