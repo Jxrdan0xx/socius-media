@@ -858,13 +858,28 @@
    "date": "2026-12-15",
    "time": "18:00",
    "theme": "midnight",
-   "pillar": "Live opportunities",
+   "pillar": "Candidate value",
    "topic": "Open roles, salary upfront (December): 3-4 real roles from sociustalent.com/jobs, one per slide, each with the skill it hinges on (title, sector, location and salary exactly as listed; never a count of roles). Same shape as the 9 Nov 'Open roles, with the salary upfront' carousel. If the jobs page can't be read, swap for an evergreen 'skills Web3 and AI startups are hiring for' carousel (general, no invented stats).",
    "format": "carousel",
    "goal": "Candidates and hiring leads",
-   "status": "todo",
-   "note": "Moved to December to stay within the 20 posts/month budget Review 1 Dec: moved from 10 Dec to 15 Dec and merged with a live-roles post. The 9 Nov roles carousel was the best non-photo LinkedIn company post of November (99 derived clicks and 67.7% engagement rate on 161 impressions, 2 shares, 1 comment). Tuesday keeps it clear of Jordan's Friday roles round-up. LinkedIn 12:15 (midday arm of the timing test).",
-   "linkedin_time": "2026-12-15 12:15"
+   "status": "scheduled",
+   "note": "Moved to December to stay within the 20 posts/month budget Review 1 Dec: moved from 10 Dec to 15 Dec and merged with a live-roles post. The 9 Nov roles carousel was the best non-photo LinkedIn company post of November (99 derived clicks and 67.7% engagement rate on 161 impressions, 2 shares, 1 comment). Tuesday keeps it clear of Jordan's Friday roles round-up. LinkedIn 12:15 (midday arm of the timing test). 12 Dec run: sociustalent.com/jobs could not be read (the fetch permission request went unanswered and the shell proxy blocks the site), so per BRAND hard rule 2 and this entry's fallback it became an evergreen carousel: 'What Web3 teams keep asking us for', five patterns from the roles we've worked on since November (taken only from role titles already published in Jordan's Friday round-ups, no salaries, no counts, not presented as live). Pillar set to Candidate value so it doesn't sit between two hiring-intelligence posts (10 and 16 Dec). 7 slides midnight: cover opener (last midnight post, 17 Nov, opened with a statement and was mostly quotes), statement chips x3, statement rows, statement chips, cta. Variety: previous 3 feed posts light (10 Dec), white (8 Dec), frame (3 Dec); midnight 0 of the last 6. Instagram + Facebook Tue 15 Dec 18:00 (Metricool December: 4 posts / 8 network-posts before this). LinkedIn Tue 15 Dec 12:15 via Buffer document carousel, no URL, ends with a question and 'send us a message'. X 4-post thread Tue 15 Dec 14:30, cover attached, link only in final post (Typefully quota 5 used, 5 left before this; 4 X posts still planned for December after this). Clean-up: Buffer socius_li had nothing scheduled, nothing to fix.",
+   "linkedin_time": "2026-12-15 12:15",
+   "title": "What Web3 teams keep asking us for",
+   "folder": "posts/2026-12-15_desk-patterns",
+   "slides": 7,
+   "metricool_id": 464978375,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=-4782360444370400234",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b1d0c54669944ad5fc2c15e",
+    "date": "2026-12-15 12:15"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12609898,
+    "date": "2026-12-15 14:30"
+   }
   },
   {
    "n": 6,
@@ -918,6 +933,178 @@
    "format": "x-single",
    "topic": "X-only question: what's the one role your team must get right in 2027? Single post, no stats, invite replies. No link.",
    "note": "Review 1 Dec: added to use the last spare December Typefully credit (Tuesday between Christmas and New Year)."
+  },
+  {
+   "date": "2027-01-03",
+   "time": "14:30",
+   "status": "todo",
+   "pillar": "Culture & moments",
+   "theme": null,
+   "topic": "X-only: Bitcoin genesis block anniversary (mined 3 Jan 2009). Short post, the date matters so Sunday is fine. No link.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time.",
+   "channels": [
+    "x"
+   ],
+   "format": "x-single"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Culture & moments",
+   "theme": "white",
+   "topic": "Events in January 2027 carousel (Tier 3 monthly round-up, one slide per event: date card, city). Verify every date on the official site first; add events found to moments.json. Never imply we're attending.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-05 12:15"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Hiring intelligence",
+   "theme": "frame",
+   "topic": "Hiring in Q1? A checklist of what to have in place before you open a role: the problem the hire solves, salary band, interview loop, one decision maker. Keepable checklist, founders' point of view, no invented stats.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-07 15:30"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Candidate value",
+   "theme": "terminal",
+   "topic": "Moving from TradFi into crypto: what transfers (risk, compliance, trading systems, product discipline) and what to learn first. Practical, no invented stats.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-12 12:15"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Socius brand and proof",
+   "theme": "midnight",
+   "topic": "Candidate-side testimonial from TESTIMONIALS.md (one not used in the last 6 weeks, word for word). Quote slides, credit as listed.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-14 15:30"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Live opportunities",
+   "theme": "light",
+   "topic": "Open roles, salary upfront (January): 3-4 real roles from sociustalent.com/jobs, one per slide, title/sector/location/salary exactly as listed, never a count. If the jobs page can't be read, swap for an evergreen candidate topic. Tuesday keeps it clear of Jordan's Friday round-up.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-19 12:15"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "14:30",
+   "status": "todo",
+   "pillar": "Conversation",
+   "theme": null,
+   "topic": "X-only question: what's one skill you're learning this year to stay ahead in Web3 or AI? Invite replies. No link.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time.",
+   "channels": [
+    "x"
+   ],
+   "format": "x-single"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Culture & moments",
+   "theme": "photo",
+   "topic": "Real photo post: ask Jordan for new photos (new year, desk, an event, the team). Raw slides, words in the caption. If no new photo with a face exists, use theme_fallback with a behind-the-scenes 'how a search runs at Socius' post (no invented numbers).",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-21 15:30",
+   "theme_fallback": "frame"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Hiring intelligence",
+   "theme": "gradient",
+   "topic": "How long should a Web3 hiring process take? A tight interview loop founders can copy (stages, who's in each, feedback within a day). Opinion, no invented stats.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-26 12:15"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Candidate value",
+   "theme": "white",
+   "topic": "Token compensation: the questions to ask before you sign (vesting, cliff, what happens if you leave, liquidity). General questions only, not financial advice, no numbers.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-01-28 15:30"
+  },
+  {
+   "date": "2027-02-02",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Culture & moments",
+   "theme": "terminal",
+   "topic": "Events in February 2027 carousel (Tier 3 round-up; ETHDenver is likely Tier 2 with its own 'who's going?' card: verify dates on ethdenver.com first).",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-02-02 12:15"
+  },
+  {
+   "date": "2027-02-04",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Hiring intelligence",
+   "theme": "midnight",
+   "topic": "Remote, hybrid or in a hub? When location really matters for a Web3 or AI hire, and when it just shrinks your pool. No invented stats.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-02-04 15:30"
+  },
+  {
+   "date": "2027-02-09",
+   "time": "18:00",
+   "status": "todo",
+   "pillar": "Candidate value",
+   "theme": "frame",
+   "topic": "Your first 90 days at a Web3 startup: a keepable checklist (learn the product onchain, meet users, ship something small early).",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-02-09 12:15"
+  },
+  {
+   "date": "2027-02-10",
+   "time": "14:30",
+   "status": "todo",
+   "pillar": "Conversation",
+   "theme": null,
+   "topic": "X-only question: founders, what's the one interview question that tells you the most? Invite replies. No link.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time.",
+   "channels": [
+    "x"
+   ],
+   "format": "x-single"
+  },
+  {
+   "date": "2027-02-11",
+   "time": "20:00",
+   "status": "todo",
+   "pillar": "Socius brand and proof",
+   "theme": "light",
+   "topic": "Hiring-side testimonial from TESTIMONIALS.md (include Josh's if not used in the last 6 weeks), word for word, quote slides.",
+   "note": "Drafted 12 Dec run (fewer than 5 todo posts left). Jordan can veto. Re-check THE VARIETY RULE and pillar order at build time. LinkedIn time is provisional: apply the outcome of the 1 Jan midday-vs-afternoon review.",
+   "format": "carousel",
+   "linkedin_time": "2027-02-11 15:30"
   }
  ],
  "pinned": [
