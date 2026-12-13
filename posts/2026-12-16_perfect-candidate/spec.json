@@ -1,0 +1,56 @@
+[
+ {
+  "id": "perfect-candidate",
+  "theme": "gradient",
+  "slides": [
+   {
+    "type": "statement",
+    "eyebrow": "A checklist for founders",
+    "title": "The perfect candidate <span class='g'>doesn't exist.</span>",
+    "sub": "Chasing them costs you months and your best shortlist. Here's what to hire for instead."
+   },
+   {
+    "type": "statement",
+    "eyebrow": "The wishlist",
+    "title": "Every extra line <span class='g'>shrinks your pool</span>",
+    "sub": "Each one sounds reasonable on its own. Stacked together, they describe someone who isn't looking.",
+    "chips": ["Ex-big tech", "Three chains deep", "Rust and Go and TypeScript", "Already in your city", "Shipped a token launch", "Top-tier degree"]
+   },
+   {
+    "type": "question",
+    "eyebrow": "The test",
+    "title": "Ask of every line: <span class='g'>would they fail</span> without it?",
+    "options": [
+     "Yes, by month three: it's a must-have",
+     "They'd pick it up in weeks: nice-to-have",
+     "Not sure: ask the people who'll work with them"
+    ]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Hire for these",
+    "title": "Keep the <span class='g'>must-haves</span> short.",
+    "rows": [
+     ["The core skill the role hinges on", "One, maybe two. Not the whole stack."],
+     ["Proof they've done the hard part", "Shipped it, owned it, fixed it when it broke."],
+     ["How fast they learn", "New chains and tools arrive every year."],
+     ["How they work", "Small team, remote, high trust."]
+    ]
+   },
+   {
+    "type": "statement",
+    "eyebrow": "Teach these",
+    "title": "Things a strong hire <span class='g'>learns on the job</span>",
+    "sub": "If someone has the must-haves, these come quickly. Don't screen people out for them.",
+    "chips": ["Your chain of choice", "A second language", "Your internal tooling", "Your domain's jargon", "A specific framework"]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Before you post the role",
+    "title": "Write the spec <span class='g'>you can fill.</span>",
+    "sub": "Must-haves first, everything else is a bonus. Want a second pair of eyes on your job spec? Send us a message.",
+    "buttons": ["Send us a message", "DM us your spec"]
+   }
+  ]
+ }
+]

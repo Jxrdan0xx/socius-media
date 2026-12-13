@@ -1,0 +1,20 @@
+The perfect candidate doesn't exist.
+
+Chasing them costs founders months. Here's what to hire for instead 🧵
+---
+Most specs are a wishlist: big tech, three chains deep, Rust and Go and TS, already in your city.
+
+Each line sounds reasonable. Stacked together, they describe someone who isn't looking.
+---
+The test for every line: would they fail without it by month three?
+
+Yes: must-have.
+They'd learn it in weeks: bonus.
+---
+Keep 3-4 must-haves: the core skill, proof they've done the hard part, how fast they learn, how they work.
+
+Your chain, tooling and jargon? Teach them on the job.
+---
+Want a second pair of eyes on your job spec? DM us.
+
+https://sociustalent.com/talent

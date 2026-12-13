@@ -1,0 +1,24 @@
+The perfect candidate doesn't exist. Chasing them costs you months, and often your best shortlist.
+
+Most job specs start as a wishlist. Big-tech background, three chains deep, Rust and Go and TypeScript, already in your city, shipped a token launch. Each line sounds reasonable on its own. Stacked together, they describe someone who isn't looking.
+
+One test cuts the list down. Ask of every line: would they fail in this role without it by month three?
+
+Yes: it's a must-have.
+They'd pick it up in weeks: it's a nice-to-have.
+Not sure: ask the people who'll work with them.
+
+What's left is usually three or four things:
+
+1. The core skill the role hinges on. One, maybe two, not the whole stack.
+2. Proof they've done the hard part before. Shipped it, owned it, fixed it when it broke.
+3. How fast they learn. New chains and tools arrive every year.
+4. How they work. Small team, remote, high trust.
+
+Everything else, your chain of choice, your internal tooling, your domain's jargon, a strong hire learns on the job. Don't screen people out for it.
+
+Founders: what's one line you've dropped from a job spec and never missed?
+
+If you'd like a second pair of eyes on a spec before it goes out, send us a message.
+
+#Web3Hiring #StartupHiring #TechRecruitment
