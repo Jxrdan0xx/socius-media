@@ -890,9 +890,24 @@
    "topic": "The perfect candidate doesn't exist (and what to hire for instead): a keepable checklist of the 3-4 things that matter most vs the nice-to-haves that shrink your pool. Founders' point of view, no invented stats.",
    "format": "carousel",
    "goal": "Engagement",
-   "status": "todo",
-   "note": "Moved to make room for real photo posts 9 Nov: moved from 2026-12-13 to 2026-12-15 (Tue-Thu rule, Buffer timing study). Review 1 Dec: moved from 15 Dec to 16 Dec and theme midnight -> gradient (variety rule: previous three are 15 Dec midnight, 10 Dec light, 8 Dec white). LinkedIn 15:30 (afternoon arm of the timing test; pairs with the 10 Dec midday hiring-intelligence carousel). End with a question.",
-   "linkedin_time": "2026-12-16 15:30"
+   "status": "scheduled",
+   "note": "Moved to make room for real photo posts 9 Nov: moved from 2026-12-13 to 2026-12-15 (Tue-Thu rule, Buffer timing study). Review 1 Dec: moved from 15 Dec to 16 Dec and theme midnight -> gradient (variety rule: previous three are 15 Dec midnight, 10 Dec light, 8 Dec white). LinkedIn 15:30 (afternoon arm of the timing test; pairs with the 10 Dec midday hiring-intelligence carousel). End with a question. 13 Dec run: scheduled. 6 slides gradient: statement opener (last gradient post, 26 Nov, was a single statement static; the previous two posts opened with covers), statement chips (the wishlist), question (the month-three test A/B/C), statement rows (four must-haves), statement chips (teach on the job), cta. Variety: previous 3 feed posts midnight (15 Dec), light (10 Dec), white (8 Dec); gradient 1 of the last 6, 2 with this. No stats or claims. Instagram + Facebook Wed 16 Dec 18:00 (Metricool December: 5 posts / 10 network-posts before this, 12 after). LinkedIn Wed 16 Dec 15:30 via Buffer document carousel, no URL, ends with a question and 'send us a message'. X 5-post thread Wed 16 Dec 14:30, cover attached with alt text, link only in final post (Typefully quota 5 used, 5 left before this; this plus 17, 22, 29 Dec uses 9 of 10 once 15 Dec publishes: all 10). Clean-up: Buffer socius_li had only 15 Dec (no URL or role count), nothing to fix.",
+   "linkedin_time": "2026-12-16 15:30",
+   "title": "The perfect candidate doesn't exist",
+   "folder": "posts/2026-12-16_perfect-candidate",
+   "slides": 6,
+   "metricool_id": 466017621,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=8583328967539445013",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b1e5c77bee0e9daaecc9927",
+    "date": "2026-12-16 15:30"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12630980,
+    "date": "2026-12-16 14:30"
+   }
   },
   {
    "date": "2026-12-17",
