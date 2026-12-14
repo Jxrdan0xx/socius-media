@@ -912,7 +912,7 @@
   {
    "date": "2026-12-17",
    "time": "14:30",
-   "status": "todo",
+   "status": "scheduled",
    "pillar": "Conversation",
    "theme": null,
    "channels": [
@@ -920,7 +920,14 @@
    ],
    "format": "x-single",
    "topic": "X-only question: Founders, which hire do you wish you'd made six months earlier? Single post, no stats, invite replies. No link.",
-   "note": "Review 1 Dec: added to use a spare December Typefully credit."
+   "note": "Review 1 Dec: added to use a spare December Typefully credit. 14 Dec run: scheduled. Single text-only X post (no image, no link), ends by inviting one-line replies, one hashtag. Typefully quota before: 5 used, 5 left; scheduled X posts now 15, 16, 17 Dec, leaving 2 credits for 22 and 29 Dec. Clean-up: Buffer socius_li had 15 Dec (What Web3 teams keep asking us for) and 16 Dec (The perfect candidate doesn't exist) scheduled, no URL or role count in either, nothing to fix.",
+   "title": "Founders: which hire do you wish you'd made six months earlier?",
+   "folder": "posts/2026-12-17_x-hire-six-months-earlier",
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12658495,
+    "date": "2026-12-17 14:30"
+   }
   },
   {
    "n": 24,
