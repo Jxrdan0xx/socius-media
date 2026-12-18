@@ -1,0 +1,7 @@
+[{"id": "friday-roles", "theme": "midnight", "slides": [
+{"type": "cover", "eyebrow": "Live on the desk · 18 Dec", "title": "Three seats worth <span class='g'>a Friday look.</span>", "sub": "Ethereum infra, a founder seat and payments. Swipe for salaries and locations."},
+{"type": "stat", "eyebrow": "Senior DevOps Engineer", "stat": "$225–260k", "unit": "base salary", "title": "Own the infra behind <span class='g'>institutional Ethereum.</span>", "chips": ["Ethereum infra", "Remote: US / Austin", "New this week"]},
+{"type": "stat", "eyebrow": "Founder", "stat": "$300–400k", "unit": "base salary", "title": "Build a new venture from zero, <span class='g'>backed by a $1bn unicorn.</span>", "chips": ["New venture", "NYC preferred, US remote"]},
+{"type": "stat", "eyebrow": "Senior Engineering Manager", "stat": "$220–275k", "unit": "base salary", "title": "Lead engineering for <span class='g'>stablecoin payments.</span>", "chips": ["Stablecoin payments", "Chicago, 4 days onsite"]},
+{"type": "cta", "eyebrow": "Also on the desk", "title": "More roles <span class='g'>live now.</span>", "rows": [["Founding BD Lead"], ["Head of Trading Desk Platform (C++)"], ["Senior Software Engineer, Backend"]], "buttons": ["sociustalent.com/jobs", "Hiring? sociustalent.com/talent"]}
+]}]
