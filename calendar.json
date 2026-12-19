@@ -42,8 +42,7 @@
    "unused": [
     "coffee-linkedin-laptop.jpg (casual 'Monday coffee' / desk post)",
     "breakpoint-2026/collector-crypt-booth.jpg (identifiable attendees: avoid as a feature image)",
-    "breakpoint-2026/day1-signpost.jpg",
-    "breakpoint-2026/selfie-balcony-socius-tee.jpg (alt Breakpoint selfie, Socius tee visible)"
+    "breakpoint-2026/day1-signpost.jpg"
    ],
    "used_or_planned": [
     "token2049-dubai-immunefi-vip-mixer-jordan.jpg",
@@ -51,7 +50,8 @@
     "laptop-socius-sunny-cafe.jpg",
     "team/*",
     "breakpoint-2026/ (selfie-balcony-socius-tee, hall-from-balcony, olympia-station-gates, day1-badge-breakpoint-wall, day1-bull: 19 Nov recap)",
-    "breakpoint-2026/day1-hat-badge.jpg (9 Dec X-only post)"
+    "breakpoint-2026/day1-hat-badge.jpg (9 Dec X-only post)",
+    "breakpoint-2026/selfie-balcony-socius-tee.jpg (22 Dec meet the team cover)"
    ],
    "note": "Only use photos from posts/photos/. Raw slide type for people photos so text never covers faces."
   },
@@ -938,10 +938,25 @@
    "topic": "Meet the team + season's greetings: cover = real photo of Jordan at Breakpoint (posts/photos/breakpoint-2026/selfie-balcony-socius-tee.jpg, raw slide), then the illustrated portraits in posts/photos/team/ (Jordan, Founder; Joshua, Recruiter; Tegan, Researcher) as raw slides with name/role tags, then a short 'Thanks for 2026, see you in the new year' cta slide. Bios as on sociustalent.com. No invented year-in-review numbers.",
    "format": "carousel",
    "goal": "Trust",
-   "status": "todo",
+   "status": "scheduled",
    "photo": "breakpoint-2026/selfie-balcony-socius-tee.jpg + team/*",
-   "note": "Review 1 Nov: moved from 12:00 to 20:00 (noon IG slots weakest in October). 9 Nov: moved from 2026-12-19 to 2026-12-22 (Tue-Thu rule, Buffer timing study). Review 1 Dec: now doubles as the Christmas post (25 Dec moment) so we don't add a generic holiday graphic (26 Nov Thanksgiving static: 46 IG reach, 3 LinkedIn clicks). Real faces were November's clear winner: the 16 and 19 Nov Breakpoint photo carousels reached 552 and 475 on Instagram vs a median of 49 for graphics, and drove 265 and 195 derived LinkedIn clicks. Time 20:00 -> 18:00 (no difference between 18:00 and 20:00 in November; earlier is safer in Christmas week). LinkedIn 12:15 (midday arm).",
-   "linkedin_time": "2026-12-22 12:15"
+   "note": "Review 1 Nov: moved from 12:00 to 20:00 (noon IG slots weakest in October). 9 Nov: moved from 2026-12-19 to 2026-12-22 (Tue-Thu rule, Buffer timing study). Review 1 Dec: now doubles as the Christmas post (25 Dec moment) so we don't add a generic holiday graphic (26 Nov Thanksgiving static: 46 IG reach, 3 LinkedIn clicks). Real faces were November's clear winner: the 16 and 19 Nov Breakpoint photo carousels reached 552 and 475 on Instagram vs a median of 49 for graphics, and drove 265 and 195 derived LinkedIn clicks. Time 20:00 -> 18:00 (no difference between 18:00 and 20:00 in November; earlier is safer in Christmas week). LinkedIn 12:15 (midday arm). 19 Dec run: scheduled. 6 slides photo: raw cover (Breakpoint balcony selfie, Socius tee), midnight statement intro (new: the 16 and 19 Nov photo posts were all raw + cta), raw portraits of Jordan, Josh, Tegan with name/role tags, frame cta 'Thanks for 2026. See you in 2027.' (previous photo ctas were gradient and light). Bios from BRAND.md Team section (sociustalent.com could not be fetched: permission request unanswered); no numbers or claims. Variety: previous 3 feed posts gradient (16 Dec), midnight (15 Dec), light (10 Dec); photo 0 of the last 6. Instagram + Facebook Tue 22 Dec 18:00 (Metricool December: 6 posts / 12 network-posts before this, 14 after). LinkedIn Tue 22 Dec 12:15 via Buffer document carousel, no URL, ends 'send us a message'. X 3-post thread Tue 22 Dec 14:30, cover attached with alt text, link only in final post (Typefully quota 8 used, 2 left before this; 1 left for 29 Dec). Clean-up: Buffer socius_li had nothing scheduled, nothing to fix.",
+   "linkedin_time": "2026-12-22 12:15",
+   "title": "Meet the people behind Socius",
+   "folder": "posts/2026-12-22_meet-the-team",
+   "slides": 6,
+   "metricool_id": 475637458,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=-4290832140178144482",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b2646c226775268ff3b9fb9",
+    "date": "2026-12-22 12:15"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12800099,
+    "date": "2026-12-22 14:30"
+   }
   },
   {
    "date": "2026-12-29",
