@@ -1,0 +1,14 @@
+[
+ {
+  "id": "meet-the-team",
+  "theme": "photo",
+  "slides": [
+   {"type": "raw", "bg": "../photos/breakpoint-2026/selfie-balcony-socius-tee.jpg", "tag": "The people behind Socius"},
+   {"type": "statement", "theme": "midnight", "eyebrow": "Meet the team", "title": "The faces behind <span class='g'>your next hire.</span>", "sub": "A boutique, founder-led team working both sides of every hire: the Web3 and AI teams building, and the people they need."},
+   {"type": "raw", "bg": "../photos/team/jordan-illustrated.jpg", "tag": "Jordan Edwards · Founder"},
+   {"type": "raw", "bg": "../photos/team/josh-illustrated.jpg", "tag": "Joshua Moore · Recruiter"},
+   {"type": "raw", "bg": "../photos/team/tegan-illustrated.jpg", "tag": "Tegan · Researcher"},
+   {"type": "cta", "theme": "frame", "eyebrow": "Season's greetings", "title": "Thanks for 2026. <span class='g'>See you in 2027.</span>", "sub": "Thank you to every founder, hiring manager and candidate who worked with us this year. Hiring or job hunting in the new year? Our DMs are open.", "buttons": ["DM us", "sociustalent.com"]}
+  ]
+ }
+]
