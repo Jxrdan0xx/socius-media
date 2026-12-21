@@ -26,6 +26,8 @@ SLIDE TYPES ("type"):
   raw        photo only (theme photo): full photo, small logo, optional 'tag' pill (e.g. 'Token2049 Dubai'). Use for real people photos.
   cta        closing slide. Fields: eyebrow, title, sub, buttons [str]
 
+Optional on any slide: "festive": true puts a large Santa-hat logo above the text and soft snow behind it (Christmas only).
+
 Wrap 1-3 key words in titles with <span class='g'>..</span> for the accent treatment.
 See engine/example_spec.json and posts/*/spec.json for examples.
 """
@@ -211,6 +213,31 @@ h2{font-family:var(--hf);font-weight:var(--hw);font-size:82px;line-height:1.08;l
 .t-photo h1{font-size:96px}.t-photo h2{font-size:76px}
 """
 
+# Santa hat, drawn in the mark's own 503x448 space (same art as brand/christmas-2026)
+HAT = '''
+<g transform="rotate(-24 150 20)">
+  <path d="M70,28 C80,-60 150,-120 250,-95 C215,-75 190,-40 215,30 Z" fill="url(#red)"/>
+  <path d="M250,-95 C285,-80 300,-40 292,-5" fill="none" stroke="url(#red)" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="292" cy="2" r="30" fill="#fff"/>
+  <circle cx="284" cy="-6" r="10" fill="#E9ECF5"/>
+  <rect x="52" y="10" width="182" height="46" rx="23" fill="#fff"/>
+  <rect x="52" y="38" width="182" height="18" rx="9" fill="#E3E7F2"/>
+</g>
+<defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4D5E"/><stop offset="1" stop-color="#C3122C"/></linearGradient></defs>
+'''
+
+def snow(color="#6A5CFF", seed=25):
+    import random
+    r = random.Random(seed); out = ""
+    for _ in range(90):
+        x, y = r.uniform(0, 1080), r.uniform(190, 1350)
+        if (70 < x < 900 and 330 < y < 1230) or 1220 < y < 1290: continue  # keep clear of logo and text
+        out += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(2.5, 8):.1f}" fill="{color}" opacity="{r.uniform(.12, .4):.2f}"/>'
+    for x, y, z, o in ((905, 420, 78, .38), (985, 690, 40, .26), (780, 300, 34, .24), (960, 1090, 54, .28)):
+        arms = "".join(f'<g transform="rotate({a})"><path d="M0,0V-{z}M0,-{z*.55:.0f}L{z*.24:.0f},-{z*.8:.0f}M0,-{z*.55:.0f}L-{z*.24:.0f},-{z*.8:.0f}"/></g>' for a in range(0, 360, 60))
+        out += f'<g transform="translate({x},{y}) rotate(12)" fill="none" stroke="{color}" stroke-width="{max(3, z/13):.1f}" stroke-linecap="round" opacity="{o}">{arms}</g>'
+    return f'<svg class="fx" viewBox="0 0 1080 1350">{out}</svg>'
+
 def esc_attr(s):
     return s.replace('"', "&quot;")
 
@@ -230,6 +257,10 @@ def slide(s, i, n, theme, spec_dir):
         pre += f'<img class="ghost" src="{MARK}">'
     if t == "cta":
         h += f'<img class="bigmark" src="{MARK}">'
+    if s.get("festive"):
+        pre += snow()
+        h += (f'<div style="position:relative;width:360px;height:321px;margin:90px 0 64px"><img src="{MARK}" style="width:360px">'
+              f'<svg style="position:absolute;inset:0;width:360px;height:321px;overflow:visible;filter:drop-shadow(0 3px 5px rgba(14,17,38,.22))" viewBox="0 0 503 448">{HAT}</svg></div>')
     if t == "event":
         h += (f'<div class="ev"><div class="date"><div class="d1">{s.get("day", "")}</div>'
               f'<div class="d2">{s.get("month", "")}</div></div></div>')
