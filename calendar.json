@@ -959,9 +959,36 @@
    }
   },
   {
+   "date": "2026-12-25",
+   "time": "18:00",
+   "theme": "light",
+   "status": "scheduled",
+   "pillar": "Culture & moments",
+   "topic": "Merry Christmas from the Socius team (requested by Jordan, 21 Dec)",
+   "format": "static",
+   "goal": "Trust",
+   "title": "Merry Christmas",
+   "folder": "posts/2026-12-25_merry-christmas",
+   "slides": 1,
+   "note": "21 Dec: requested by Jordan. Single light-theme slide with the Santa-hat logo (new 'festive' option in engine/build.py). Variety: previous 3 feed posts photo (22 Dec), gradient (16 Dec), midnight (15 Dec); light 2 of the last 6 with 10 Dec. LinkedIn is a single image (short holiday post).",
+   "linkedin_time": "2026-12-25 12:15",
+   "metricool_id": 478183513,
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7429706&openWithPostUuid=972356710090492640",
+   "linkedin": {
+    "status": "scheduled",
+    "buffer_id": "6b28f3022dddbb00939d9f2c",
+    "date": "2026-12-25 12:15"
+   },
+   "x": {
+    "status": "scheduled",
+    "typefully_id": 12853424,
+    "date": "2026-12-25 14:30"
+   }
+  },
+  {
    "date": "2026-12-29",
    "time": "14:30",
-   "status": "todo",
+   "status": "skipped",
    "pillar": "Conversation",
    "theme": null,
    "channels": [
@@ -969,7 +996,7 @@
    ],
    "format": "x-single",
    "topic": "X-only question: what's the one role your team must get right in 2027? Single post, no stats, invite replies. No link.",
-   "note": "Review 1 Dec: added to use the last spare December Typefully credit (Tuesday between Christmas and New Year)."
+   "note": "Review 1 Dec: added to use the last spare December Typefully credit (Tuesday between Christmas and New Year). 21 Dec: skipped. Jordan asked for a Merry Christmas post on 25 Dec, which uses the last December Typefully credit. The question can be reused in January if a credit is spare."
   },
   {
    "date": "2027-01-03",
