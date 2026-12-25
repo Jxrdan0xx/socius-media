@@ -1,0 +1,7 @@
+[{"id": "friday-roles", "theme": "midnight", "slides": [
+{"type": "cover", "eyebrow": "Live on the desk · 25 Dec", "title": "Three seats to <span class='g'>start 2027 with.</span>", "sub": "Margin infra, a new exchange and L1 security. Swipe for salaries and locations."},
+{"type": "stat", "eyebrow": "Blockchain Engineer", "stat": "$200–400k", "unit": "base salary", "title": "Let traders post collateral <span class='g'>without selling it.</span>", "chips": ["Perps margin infra", "NYC or SF, onsite"]},
+{"type": "stat", "eyebrow": "Head of Products and New Listings", "stat": "$200–290k", "unit": "base salary", "title": "Own contract design for a <span class='g'>24/7 futures venue.</span>", "chips": ["US exchange", "Remote US", "Founding role"]},
+{"type": "stat", "eyebrow": "Director, Ecosystem Product Security", "stat": "$225–335k", "unit": "base salary", "title": "Set the security bar for <span class='g'>a whole ecosystem.</span>", "chips": ["L1 foundation", "NYC or SF, onsite"]},
+{"type": "cta", "eyebrow": "Also on the desk", "title": "More roles <span class='g'>live now.</span>", "rows": [["Head of Capital Formation"], ["Senior Mobile Engineer (React Native)"], ["Staff Full-Stack Engineer"]], "buttons": ["sociustalent.com/jobs", "Hiring? sociustalent.com/talent"]}
+]}]
